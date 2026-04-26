@@ -1,0 +1,7 @@
+D:\Visual Rust\Visual-Rust\EjercicioFibonacci\bin\Debug\EjercicioFibonacci.exe.config
+D:\Visual Rust\Visual-Rust\EjercicioFibonacci\bin\Debug\EjercicioFibonacci.exe
+D:\Visual Rust\Visual-Rust\EjercicioFibonacci\bin\Debug\EjercicioFibonacci.pdb
+D:\Visual Rust\Visual-Rust\EjercicioFibonacci\obj\Debug\EjercicioFibonacci.csproj.AssemblyReference.cache
+D:\Visual Rust\Visual-Rust\EjercicioFibonacci\obj\Debug\EjercicioFibonacci.csproj.CoreCompileInputs.cache
+D:\Visual Rust\Visual-Rust\EjercicioFibonacci\obj\Debug\EjercicioFibonacci.exe
+D:\Visual Rust\Visual-Rust\EjercicioFibonacci\obj\Debug\EjercicioFibonacci.pdb
